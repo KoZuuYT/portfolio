@@ -1,0 +1,52 @@
+:root{--bg:#14161d;--panel:#1d2029;--line:#2e3240;--text:#eceef4;--muted:#9aa0b4;--accent:#5fd38d}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,Segoe UI,Roboto,sans-serif}
+h1,h2,h3,h4{line-height:1.2;margin:0 0 .5em}
+.hero{text-align:center;padding:72px 20px 48px;background:radial-gradient(ellipse at top,#243a32,transparent 70%)}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem)}
+.hero p{max-width:580px;margin:0 auto 24px;color:var(--muted)}
+.hero strong{color:var(--text)}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:4px 14px;margin-bottom:20px;font-size:.85rem}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 8px var(--accent)}
+nav{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn,.chips button,.filters button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 18px;cursor:pointer;text-decoration:none;transition:.15s}
+.btn:hover,.chips button:hover,.filters button:hover{border-color:var(--accent)}
+.btn.primary,[aria-pressed=true]{background:var(--accent)!important;border-color:var(--accent)!important;color:#0d1f15!important;font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:0 20px}
+section{padding:40px 0}
+h2{font-size:1.8rem}h2 small{font-size:.9rem;color:var(--muted)}
+.sub{color:var(--muted);margin-top:0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{font:inherit;color:inherit;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:0;overflow:hidden;cursor:pointer;transition:transform .2s,border-color .2s}
+.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:var(--accent)}
+.card img{display:block;width:100%;aspect-ratio:1;padding:12px;background:radial-gradient(circle,#343a4d,#1d2029 72%)}
+.card span{display:block;padding:12px 16px}
+.card small{display:block;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:16px}
+.cards article,dl,.cta{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.cards p{margin:0;color:var(--muted)}
+.cards .price{font-size:2rem;font-weight:700;color:var(--accent)}
+dl{margin:0}dt{font-weight:700}dd{margin:0 0 16px;color:var(--muted)}dd:last-child{margin:0}
+.cta{text-align:center;margin:40px 0}
+footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px 20px 40px}
+dialog{width:min(940px,96vw);max-height:96vh;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:18px;padding:20px}
+dialog::backdrop{background:#000b}
+.v-head{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.v-head h3{margin:0;font-size:1.5rem}.v-head p{margin:0 0 12px;color:var(--muted);font-size:.9rem}
+.v-body{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:16px}
+.stage{position:relative;aspect-ratio:1;max-height:62vh;width:100%;border-radius:14px;background:radial-gradient(circle,#3a4156,#1b1e27 75%);user-select:none;-webkit-user-drag:none}
+.stage canvas,.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;touch-action:pan-y}
+.stage canvas.drag{cursor:grab}
+#loading{position:absolute;left:12px;bottom:4px;color:var(--muted)}
+.main{min-width:0}
+.side{overflow:auto;max-height:62vh}
+.side h4{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{padding:4px 12px;font-size:.9rem}
+.controls{display:flex;gap:10px;align-items:center;margin-top:14px}
+.controls input{flex:1;accent-color:var(--accent);min-width:0}
+select{font:inherit;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px}
+@media (max-width:700px){.v-body{grid-template-columns:1fr}.side{max-height:none}}

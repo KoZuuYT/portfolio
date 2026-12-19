@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KoZuu · Blockbench Commissions</title>
+<meta name="description" content="Affordable Blockbench models and animations for Minecraft mods. Commissions open.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <span class="badge"><i></i> Commissions open</span>
+  <h1>3D Blockbench modeler<br>for your Minecraft mod</h1>
+  <p>Affordable models and animations. Just to be completely transparent: <strong>I am not a professional</strong>, but I'm dedicated to delivering the best quality I can for your mod.</p>
+  <nav><a class="btn primary" href="#work">See my work</a><a class="btn" href="#pricing">Pricing</a></nav>
+</header>
+
+<main>
+  <section id="work">
+    <h2>Portfolio</h2>
+    <p class="sub">Open a model to rotate it, check it from several angles and play its animations.</p>
+    <div class="filters" id="filters" role="group" aria-label="Filter models"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="pricing">
+    <h2>Pricing <small>USD</small></h2>
+    <div class="cards">
+      <article><h3>Simple</h3><p class="price">$3 – $6</p><p>Items, blocks, props, hats</p></article>
+      <article><h3>Medium</h3><p class="price">$8 – $15</p><p>Standard mobs, basic rigs</p></article>
+      <article><h3>Complex</h3><p class="price">$15 – $25</p><p>Detailed creatures and bosses</p></article>
+    </div>
+    <p class="sub">Prices depend on complexity and whether you need animations. Negotiable!</p>
+  </section>
+
+  <section id="info">
+    <h2>Important info &amp; limitations</h2>
+    <dl>
+      <dt>Textures</dt><dd>I'm best at standard Minecraft sizes (16x/32x). I <em>can</em> do larger textures if you really want, but the result will likely be lower quality due to my current skill limitations.</dd>
+      <dt>Delivery time</dt><dd>Please be patient! It might take me a little while, both because of personal responsibilities (school/life) and because I want to put real effort into making it look good.</dd>
+      <dt>Payment</dt><dd><strong>PayPal only</strong>, due to limitations in my country. Pay-first or 50/50 split, to keep things safe for both sides.</dd>
+    </dl>
+  </section>
+
+  <section id="contact" class="cta">
+    <h2>Interested? DM me!</h2>
+    <p id="contact-text">Send me a DM where you found my post. We can talk about your idea and check out examples of my past work.</p>
+    <div id="contact-links"></div>
+  </section>
+</main>
+
+<footer>Fan art is shown as a skill example only. Ben 10 and Minecraft belong to their respective owners; this page is not affiliated with them.</footer>
+
+<dialog id="viewer" aria-labelledby="v-name">
+  <div class="v-head">
+    <div><h3 id="v-name"></h3><p id="v-meta"></p></div>
+    <button id="v-close" class="btn" aria-label="Close">✕</button>
+  </div>
+  <div class="v-body">
+    <div class="main">
+    <div class="stage">
+      <canvas id="canvas" width="400" height="400"></canvas>
+      <img id="still" alt="" hidden>
+      <p id="loading">Loading…</p>
+    </div>
+  <div class="controls">
+    <button id="play" class="btn" aria-label="Play or pause">❚❚</button>
+    <input id="scrub" type="range" min="0" value="0" step="1" aria-label="Frame">
+    <select id="speed" aria-label="Speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option></select>
+  </div>
+    </div>
+    <div class="side">
+      <h4>Angles</h4>
+      <div class="chips" id="v-views"></div>
+      <div id="v-anim-wrap">
+        <h4>Animations</h4>
+        <div class="chips" id="v-anims"></div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
