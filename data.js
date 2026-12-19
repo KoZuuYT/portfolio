@@ -498,6 +498,46 @@ const MODELS=[
   ]
  },
  {
+  "slug": "vankyu",
+  "name": "Vankyu",
+  "category": "creature",
+  "note": "",
+  "cubes": 182,
+  "texture": "256×256",
+  "totalAnimations": 0,
+  "animations": []
+ },
+ {
+  "slug": "monarch-lurker",
+  "name": "Monarch Lurker of the Ice Kingdom",
+  "category": "creature",
+  "note": "",
+  "cubes": 148,
+  "texture": "512×512",
+  "totalAnimations": 0,
+  "animations": []
+ },
+ {
+  "slug": "megahorn",
+  "name": "Megahorn",
+  "category": "creature",
+  "note": "",
+  "cubes": 70,
+  "texture": "256×256",
+  "totalAnimations": 0,
+  "animations": []
+ },
+ {
+  "slug": "minotaurus",
+  "name": "Minotaurus",
+  "category": "creature",
+  "note": "",
+  "cubes": 106,
+  "texture": "512×512",
+  "totalAnimations": 0,
+  "animations": []
+ },
+ {
   "slug": "lumishrew",
   "name": "Lumishrew",
   "category": "mob",
