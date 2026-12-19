@@ -1,5 +1,6 @@
-// Your contact links. Leave a value empty to hide it.
+// Your contact info. Change it here and the whole page follows.
 const CONTACT = {
-  discord: "",   // your Discord username, e.g. "myname"
-  links: []      // e.g. [{ label: "Reddit", url: "https://reddit.com/user/..." }]
+  name: "kozzy",
+  discord: "kozzy.",   // Discord username
+  links: []            // extra buttons, e.g. [{ label: "Reddit", url: "https://reddit.com/user/..." }]
 };
