@@ -5,18 +5,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>kozzy · Blockbench Commissions</title>
 <meta name="description" content="Affordable Blockbench models and animations for Minecraft mods. From $3, PayPal. DM kozzy. on Discord.">
-<!-- link preview (Discord and others) -->
-<meta property="og:type" content="website">
+<!-- link embed: Discord plays the showreel inline -->
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="kozzy · Blockbench commissions">
 <meta property="og:url" content="https://kozuuyt.github.io/portfolio/">
-<meta property="og:title" content="kozzy · Blockbench Commissions (OPEN)">
-<meta property="og:description" content="Models &amp; animations for Minecraft mods. Simple $3–6 · Medium $8–15 · Complex $15–25. DM kozzy. on Discord.">
-<meta property="og:image" content="https://kozuuyt.github.io/portfolio/assets/og.jpg?v=4">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="kozzy · Commissions open">
+<meta property="og:description" content="Blockbench models &amp; animations for Minecraft mods. From $3, PayPal. DM kozzy. on Discord.">
+<meta property="og:image" content="https://kozuuyt.github.io/portfolio/assets/poster.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:video" content="https://kozuuyt.github.io/portfolio/assets/showreel.mp4">
+<meta property="og:video:url" content="https://kozuuyt.github.io/portfolio/assets/showreel.mp4">
+<meta property="og:video:secure_url" content="https://kozuuyt.github.io/portfolio/assets/showreel.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1280">
+<meta property="og:video:height" content="720">
+<meta name="twitter:card" content="player">
+<meta name="twitter:image" content="https://kozuuyt.github.io/portfolio/assets/poster.jpg">
+<meta name="twitter:player:stream" content="https://kozuuyt.github.io/portfolio/assets/showreel.mp4">
+<meta name="twitter:player:stream:content_type" content="video/mp4">
+<meta name="twitter:player:width" content="1280">
+<meta name="twitter:player:height" content="720">
 <meta name="theme-color" content="#e5484d">
 <link rel="icon" href="assets/avatar.webp">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&display=swap">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <div class="topbar">
@@ -31,9 +45,15 @@
 
 <main id="top">
   <header class="intro">
+    <div>
     <h1>Hi, I'm kozzy. I make Blockbench models for Minecraft mods.</h1>
     <p>My commissions are open and cheap, I'm doing this to make some extra money. To be completely transparent: <strong>I am not a professional</strong>, but I'm dedicated to delivering the best quality I can for your mod.</p>
     <p>Prices start at $3, payment is through PayPal. My Discord is <b data-discord></b> <button class="link" data-copy-user>copy</button></p>
+    </div>
+    <button class="showcase" id="showcase" aria-label="Open the featured model">
+      <canvas id="show-canvas" width="400" height="400"></canvas>
+      <span id="show-label"></span>
+    </button>
   </header>
 
   <section id="work">
@@ -151,8 +171,8 @@
 
 <div id="toast" role="status"></div>
 
-<script src="config.js?v=4"></script>
-<script src="data.js?v=4"></script>
-<script src="app.js?v=4"></script>
+<script src="config.js?v=5"></script>
+<script src="data.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

@@ -102,6 +102,26 @@ for (const [key, label] of Object.entries(CATS)) {
   $("filters").append(b);
 }
 
+/* ---------- featured model at the top ---------- */
+const FEATURED = ["mothok", "diamondhead", "sebosum", "fourarms", "lumishrew"].map(s => MODELS.find(m => m.slug === s)).filter(m => m && idleOf(m));
+const showCtx = $("show-canvas").getContext("2d");
+let show = null, showIndex = 0;
+function feature(i) {
+  const m = FEATURED[i];
+  const img = new Image();
+  img.onload = () => {
+    show = { m, img, clip: idleOf(m), start: performance.now() };
+    $("show-label").textContent = m.name;
+    drawFrame(showCtx, img, 0);
+  };
+  img.src = url(m, "anim-idle");
+}
+feature(0);
+if (!calm) setInterval(() => {
+  if (!document.hidden && scrollY < innerHeight && !$("viewer").open) feature(showIndex = (showIndex + 1) % FEATURED.length);
+}, 6000);
+$("showcase").onclick = () => { location.hash = (show?.m || FEATURED[0]).slug; };
+
 /* ---------- viewer ---------- */
 const ctx = $("canvas").getContext("2d");
 let model, clip, sheet, frame = 0, pos = 0, playing = false, last = 0, acc = 0;
@@ -181,6 +201,7 @@ function tick(now) {
     drawFrame(context, target.img, Math.max(0, n) % target.clip.frames);
   };
   if (hover?.img.complete && hover.img.naturalWidth) { hover.thumb.classList.add("live"); loop(hover, hover.ctx); }
+  if (show && !calm && !$("viewer").open) loop(show, showCtx);
   requestAnimationFrame(tick);
 }
 requestAnimationFrame(tick);
