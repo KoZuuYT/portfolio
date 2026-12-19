@@ -54,9 +54,6 @@ function buildMessage() {
 form.oninput = buildMessage;
 form.onsubmit = e => e.preventDefault();
 $("copy-message").onclick = () => copy($("message").textContent, "Message copied — paste it in my DM!");
-document.querySelectorAll("[data-type]").forEach(a => a.onclick = () => {
-  form.elements.type.value = a.dataset.type; reference = ""; buildMessage();
-});
 buildMessage();
 
 /* ---------- portfolio grid ---------- */
@@ -93,7 +90,6 @@ function card(m) {
   return b;
 }
 $("grid").append(...MODELS.map(card));
-$("f-models").textContent = MODELS.length;
 
 for (const [key, label] of Object.entries(CATS)) {
   const b = el("button", { textContent: label });
@@ -105,29 +101,6 @@ for (const [key, label] of Object.entries(CATS)) {
   };
   $("filters").append(b);
 }
-
-/* ---------- hero showcase ---------- */
-const FEATURED = ["mothok", "diamondhead", "sebosum", "fourarms", "lumishrew"].map(s => MODELS.find(m => m.slug === s)).filter(m => m && idleOf(m));
-const showCtx = $("show-canvas").getContext("2d");
-let show = null, showIndex = 0;
-function feature(i) {
-  const m = FEATURED[i];
-  const img = new Image();
-  img.onload = () => {
-    show = { m, img, clip: idleOf(m), start: performance.now() };
-    $("show-label").textContent = `${m.name} · click to open`;
-    $("show-canvas").style.opacity = 1;
-    drawFrame(showCtx, img, 0);
-  };
-  img.src = url(m, "anim-idle");
-}
-feature(0);
-if (!calm) setInterval(() => {
-  if (document.hidden || scrollY > innerHeight || $("viewer").open) return;
-  $("show-canvas").style.opacity = 0;
-  setTimeout(() => feature(showIndex = (showIndex + 1) % FEATURED.length), 350);
-}, 6000);
-$("showcase").onclick = () => { location.hash = (show?.m || FEATURED[0]).slug; };
 
 /* ---------- viewer ---------- */
 const ctx = $("canvas").getContext("2d");
@@ -208,7 +181,6 @@ function tick(now) {
     drawFrame(context, target.img, Math.max(0, n) % target.clip.frames);
   };
   if (hover?.img.complete && hover.img.naturalWidth) { hover.thumb.classList.add("live"); loop(hover, hover.ctx); }
-  if (show && !calm && !$("viewer").open) loop(show, showCtx);
   requestAnimationFrame(tick);
 }
 requestAnimationFrame(tick);
@@ -257,17 +229,3 @@ $("viewer").onclose = () => {
   if (MODELS.some(x => x.slug === location.hash.slice(1))) history.replaceState(null, "", location.pathname + location.search + "#work");
 };
 route();
-
-/* ---------- reveal on scroll + active section in the menu ---------- */
-if ("IntersectionObserver" in window) {
-  document.documentElement.classList.add("js");
-  const reveal = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add("seen"); reveal.unobserve(e.target); }
-  }), { rootMargin: "0px 0px -8% 0px" });
-  document.querySelectorAll(".reveal").forEach(s => reveal.observe(s));
-  const links = [...document.querySelectorAll(".topbar nav a")];
-  const spy = new IntersectionObserver(entries => entries.forEach(e => {
-    if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.hash === "#" + e.target.id));
-  }), { rootMargin: "-30% 0px -60% 0px" });
-  document.querySelectorAll("main section").forEach(s => spy.observe(s));
-}

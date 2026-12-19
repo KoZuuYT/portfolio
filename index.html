@@ -10,85 +10,59 @@
 <meta property="og:url" content="https://kozuuyt.github.io/portfolio/">
 <meta property="og:title" content="kozzy · Blockbench Commissions (OPEN)">
 <meta property="og:description" content="Models &amp; animations for Minecraft mods. Simple $3–6 · Medium $8–15 · Complex $15–25. DM kozzy. on Discord.">
-<meta property="og:image" content="https://kozuuyt.github.io/portfolio/assets/og.jpg?v=3">
+<meta property="og:image" content="https://kozuuyt.github.io/portfolio/assets/og.jpg?v=4">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#e5484d">
 <link rel="icon" href="assets/avatar.webp">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+15&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <div class="topbar">
-  <a class="logo" href="#top"><img src="assets/avatar.webp" alt=""><span>kozzy</span></a>
+  <a class="logo" href="#top"><img src="assets/avatar.webp" alt="">kozzy</a>
   <nav>
-    <a href="#work">Work</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#request">Request</a>
-    <a href="#faq">FAQ</a>
+    <a href="#work">Models</a>
+    <a href="#pricing">Prices</a>
+    <a href="#request">Order</a>
+    <a href="#contact">Discord</a>
   </nav>
-  <a class="btn discord small" href="#contact">Contact</a>
 </div>
 
-<header class="hero" id="top">
-  <img class="floaty f1" src="assets/deco/sword.png" alt="">
-  <img class="floaty f2" src="assets/deco/gem.png" alt="">
-  <img class="floaty f3" src="assets/deco/pick.png" alt="">
-  <div>
-    <span class="badge"><i></i> Commissions open</span>
-    <h1>Blockbench models &amp; animations <em>for your Minecraft mod</em></h1>
-    <p>Affordable commissions. To be completely transparent: <strong>I am not a professional</strong>, but I'm dedicated to delivering the best quality I can.</p>
-    <div class="actions">
-      <a class="btn primary" href="#work">See my work</a>
-      <a class="btn" href="#request">Build your request</a>
-    </div>
-    <ul class="facts">
-      <li><b>From $3</b>USD</li>
-      <li><b>PayPal</b>only</li>
-      <li><b>50/50</b>or pay first</li>
-      <li><b id="f-models">–</b>models here</li>
-    </ul>
-  </div>
-  <button class="showcase" id="showcase" aria-label="Open the featured model">
-    <canvas id="show-canvas" width="400" height="400"></canvas>
-    <span id="show-label"></span>
-    <i class="stud tl"></i><i class="stud tr"></i><i class="stud bl"></i><i class="stud br"></i>
-  </button>
-</header>
+<main id="top">
+  <header class="intro">
+    <h1>Hi, I'm kozzy. I make Blockbench models for Minecraft mods.</h1>
+    <p>My commissions are open and cheap, I'm doing this to make some extra money. To be completely transparent: <strong>I am not a professional</strong>, but I'm dedicated to delivering the best quality I can for your mod.</p>
+    <p>Prices start at $3, payment is through PayPal. My Discord is <b data-discord></b> <button class="link" data-copy-user>copy</button></p>
+  </header>
 
-<div class="edge" aria-hidden="true"></div>
-
-<main>
-  <section id="work" class="reveal">
-    <h2><img class="px" src="assets/deco/sword.png" alt="">Portfolio</h2>
-    <p class="sub">Open any model to rotate it, check every angle and play its animations.</p>
+  <section id="work">
+    <h2>Models I've made</h2>
+    <p class="sub">Click one to spin it around and play its animations.</p>
     <div class="filters" id="filters" role="group" aria-label="Filter models"></div>
     <div class="grid" id="grid"></div>
   </section>
 
-  <section id="pricing" class="reveal">
-    <h2><img class="px" src="assets/deco/gem.png" alt="">Pricing <small>USD</small></h2>
-    <div class="cards">
-      <article><h3>Simple</h3><p class="price">$3 – $6</p><p>Items, blocks, props, hats</p><a class="btn" href="#request" data-type="simple">Request simple</a></article>
-      <article><h3>Medium</h3><p class="price">$8 – $15</p><p>Standard mobs, basic rigs</p><a class="btn" href="#request" data-type="medium">Request medium</a></article>
-      <article><h3>Complex</h3><p class="price">$15 – $25</p><p>Detailed creatures and bosses</p><a class="btn" href="#request" data-type="complex">Request complex</a></article>
-    </div>
-    <p class="sub">Prices depend on complexity and whether you need animations. Negotiable!</p>
+  <section id="pricing">
+    <h2>Prices</h2>
+    <table>
+      <tr><th>Simple</th><td>items, blocks, props, hats</td><td class="price">$3 – $6</td></tr>
+      <tr><th>Medium</th><td>standard mobs, basic rigs</td><td class="price">$8 – $15</td></tr>
+      <tr><th>Complex</th><td>detailed creatures and bosses</td><td class="price">$15 – $25</td></tr>
+    </table>
+    <p class="sub">It depends on how complex it is and whether you need animations. We can negotiate.</p>
+
+    <h3>Before you message me</h3>
+    <ul class="notes">
+      <li><b>Textures:</b> I'm best at the standard Minecraft sizes (16x/32x). I can do bigger ones if you really want, but they'll probably come out worse with my current skill.</li>
+      <li><b>Time:</b> please be patient. I have school and life going on, and I want to put real effort into making it look good.</li>
+      <li><b>Payment:</b> PayPal only, because of limitations in my country. Pay first or split 50/50, so it's safe for both of us.</li>
+    </ul>
   </section>
 
-  <section id="how" class="reveal">
-    <h2><img class="px" src="assets/deco/pick.png" alt="">How it works</h2>
-    <ol class="steps">
-      <li><b>DM me</b>Tell me your idea and we talk about it.</li>
-      <li><b>We agree</b>We settle the details and the price.</li>
-      <li><b>Payment</b>PayPal: pay first, or split 50/50.</li>
-      <li><b>I build it</b>Please be patient, I want it to look good.</li>
-    </ol>
-  </section>
-
-  <section id="request" class="reveal">
-    <h2><img class="px" src="assets/deco/paper.png" alt="">Build your request</h2>
-    <p class="sub">Pick the options, copy the message and paste it in my Discord DM. Nothing is sent from this page.</p>
+  <section id="request">
+    <h2>Order</h2>
+    <p class="sub">Fill this in if you like, then paste the message in my DMs. Nothing is sent from this page.</p>
     <form id="form" class="builder">
       <div>
         <fieldset><legend>Model type</legend>
@@ -118,19 +92,10 @@
     </form>
   </section>
 
-  <section id="faq" class="reveal">
-    <h2><img class="px" src="assets/deco/book.png" alt="">Good to know</h2>
-    <details><summary>What texture sizes do you work with?</summary><p>I'm best at standard Minecraft sizes (16x/32x). I <em>can</em> do larger textures if you really want, but the result will likely be lower quality due to my current skill limitations.</p></details>
-    <details><summary>How long does it take?</summary><p>Please be patient! It might take me a little while, both because of personal responsibilities (school/life) and because I want to put real effort into making it look good.</p></details>
-    <details><summary>How do I pay?</summary><p><strong>PayPal only</strong>, due to limitations in my country. Pay first or a 50/50 split, to keep things safe for both sides.</p></details>
-    <details><summary>Is the price fixed?</summary><p>No. It depends on complexity and whether you need animations, and it's negotiable.</p></details>
-    <details><summary>Are you a professional?</summary><p>No. But I'm dedicated to delivering the best quality I can for your mod.</p></details>
-  </section>
-
-  <section id="contact" class="reveal contact">
+  <section id="contact" class="contact">
     <div>
-      <h2><img class="px" src="assets/deco/heart.png" alt="">Let's talk</h2>
-      <p class="sub">DM me on Discord. We can talk about your idea and check out examples of my past work.</p>
+      <h2>Message me</h2>
+      <p>DM me if you're interested. We can talk about your idea, and I can show you more of my past work.</p>
       <div class="actions" id="contact-links"></div>
     </div>
     <div class="dc-card">
@@ -147,11 +112,7 @@
   </section>
 </main>
 
-<div class="edge" aria-hidden="true"></div>
-
 <footer>Fan art is shown as a skill example only. Ben 10 and Minecraft belong to their respective owners; this page is not affiliated with them.</footer>
-
-<button class="fab btn discord" data-copy-user>Copy my Discord</button>
 
 <dialog id="viewer" aria-labelledby="v-name">
   <div class="v-head">
@@ -190,8 +151,8 @@
 
 <div id="toast" role="status"></div>
 
-<script src="config.js?v=3"></script>
-<script src="data.js?v=3"></script>
-<script src="app.js?v=3"></script>
+<script src="config.js?v=4"></script>
+<script src="data.js?v=4"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
